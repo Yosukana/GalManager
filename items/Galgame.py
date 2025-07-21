@@ -1,5 +1,6 @@
 import os
 from PyQt5.QtCore import QObject, pyqtSignal
+from datetime import datetime
 
 class Galgame(QObject):
     data_changed = pyqtSignal(str)
@@ -11,6 +12,7 @@ class Galgame(QObject):
                       "simplified_name": None,
                       "folder_name": None}
         self._path = None
+        self._image_path = None
         self._labels = None
         self._vote = None
         self._start_date = None
@@ -22,10 +24,11 @@ class Galgame(QObject):
     def to_dict(self):
         return {"title": self._title,
                 "path": self._path,
+                "image_path": self._image_path,
                 "vote": self._vote,
-                "start_date": self._start_date,
-                "finish_date": self._finish_date,
-                "finished_date": self._finish_date,
+                "start_date": self._start_date.strftime("%Y-%m-%d") if self._start_date else "",
+                "finish_date": self._finish_date.strftime("%Y-%m-%d") if self._finish_date else "",
+                "finished_time": self._finished_time,
                 "played_time": self._played_time,
                 "comment": self._comment}
     
@@ -49,6 +52,54 @@ class Galgame(QObject):
         self._path = path
         self.data_changed.emit("path")
 
+    def get_image_path(self):
+        return self._image_path
+    
+    def set_image_path(self, path):
+        self._image_path = path
+        self.data_changed.emit("image_path")
+
+    def get_vote(self):
+        return self._vote
+    
+    def set_vote(self, vote):
+        self._vote = vote
+        self.data_changed.emit("vote")
+
+    def get_start_date(self):
+        return self._start_date
+    
+    def set_start_date(self, date):
+        try:
+            self._start_date =  datetime.strptime(date, "%Y-%m-%d").date()
+            self.data_changed.emit("start_date")
+        except:
+            pass
+    
+    def get_finish_date(self):
+        return self._finish_date
+
+    def set_finish_date(self, date):
+        try:
+            self._finish_date =  datetime.strptime(date, "%Y-%m-%d").date()
+            self.data_changed.emit("finish_date")
+        except:
+            pass
+
+    def get_finished_time(self):
+        return self._finished_time
+    
+    def set_finished_time(self, finished_time):
+        self.finished_time = finished_time
+        self.data_changed.emit("finished_time")
+
+    def get_played_time(self):
+        return self._played_time
+    
+    def set_played_time(self, played_time):
+        self._played_time = played_time
+        self.data_changed.emit("played_time")
+
     def is_exist(self):
         return os.path.exists(self._path)
 
@@ -61,6 +112,10 @@ class Galgame(QObject):
         for title_type in data.get("title").keys():
             g.set_title(title_type, data.get("title").get(title_type))
         g.set_path(data.get("path"))
+        g.set_image_path(data.get("image_path"))
+        g.set_vote(data.get("vote"))
+        g.set_start_date(data.get("start_date"))
+        g.set_finish_date(data.get("finish_date"))
         return g
     
 class GalgamesManager(QObject):

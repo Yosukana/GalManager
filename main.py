@@ -1,9 +1,10 @@
 import sys
 import os
-from PyQt5.QtWidgets import QApplication, QMainWindow, QToolBar, QAction, QStackedWidget, QTableWidget, QListWidget, QTableWidgetItem, QListWidgetItem, QMessageBox, QFileDialog, QHeaderView, QTabWidget, QWidget, QVBoxLayout
+from PyQt5.QtWidgets import QApplication, QMainWindow, QToolBar, QAction, QStackedWidget, QTableWidget, QListWidget, QTableWidgetItem, QListWidgetItem, QMessageBox, QFileDialog, QHeaderView, QTabWidget, QWidget, QVBoxLayout, QLabel, QTabBar
 from PyQt5.QtCore import Qt, QSize, QTimer, QProcess, QThread, pyqtSignal, QObject
 from items.Galgame import Galgame, GalgamesManager
-from views import GameTabelView, GameIconView
+from views import GameTabelView, GameIconView, GameDetailView
+from tabs import GalManagerTabWidget
 from utils import *
 import json
 
@@ -30,8 +31,18 @@ class GalManager(QMainWindow):
         view_toolbar.addAction(self.action_table)
         view_toolbar.addAction(self.action_load)
 
+        # 标签页
+        self.tab = GalManagerTabWidget()
+        self.setCentralWidget(self.tab)
+        
+        self.main_widget = QWidget()
+        self.main_layout = QVBoxLayout(self.main_widget)
+
         # 主视图区
         self.stack = QStackedWidget()
+        self.main_layout.addWidget(self.stack)
+        self.tab.addTab(self.main_widget, "主界面")
+        self.tab.tabBar().setTabButton(0, QTabBar.RightSide, None)
 
         ## 表格视图
         self.table_view = GameTabelView(self.galgames)
@@ -39,6 +50,7 @@ class GalManager(QMainWindow):
         ## 图标视图
         self.icon_view = GameIconView(self.galgames)
         self.icon_view.game_double_clicked.connect(self.galgame_launcher)
+        self.icon_view.game_right_clicked.connect(self.open_game_detail)
 
         ## 视图切换
         self.stack.addWidget(self.table_view)
@@ -46,16 +58,6 @@ class GalManager(QMainWindow):
         self.stack.setCurrentWidget(self.icon_view)
         self.action_table.triggered.connect(lambda: self.stack.setCurrentWidget(self.table_view))
         self.action_icon.triggered.connect(lambda: self.stack.setCurrentWidget(self.icon_view))
-
-        # 总标签页
-        self.tabs = QTabWidget()
-        self.setCentralWidget(self.tabs)
-
-        self.main_widget = QWidget()
-        self.main_layout = QVBoxLayout(self.main_widget)
-
-        self.main_layout.addWidget(self.stack)
-        self.tabs.addTab(self.main_widget, "主界面")
 
         # 储存已启动的游戏进程
         self.running_game_processes = []
@@ -108,6 +110,12 @@ class GalManager(QMainWindow):
                     g.set_title("folder_name", entry)
                     g.set_path(full_path)
                     self.galgames.add(g)
+
+    def open_game_detail(self, game):
+        detail_widget = GameDetailView(game)
+
+        self.tab.addTab(detail_widget, game.get_title())
+        self.tab.setCurrentWidget(detail_widget)
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)

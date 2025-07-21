@@ -1,5 +1,5 @@
 from PyQt5.QtCore import Qt, QAbstractTableModel, QVariant, QModelIndex, QAbstractListModel, QSize, pyqtSignal, QRect
-from PyQt5.QtWidgets import QTableView, QVBoxLayout, QWidget, QListView, QHeaderView, QStyledItemDelegate, QStyleOptionViewItem, QStyle
+from PyQt5.QtWidgets import QTableView, QVBoxLayout, QWidget, QListView, QHeaderView, QStyledItemDelegate, QStyleOptionViewItem, QStyle, QLabel
 from PyQt5.QtGui import QColor
 from utils import *
 
@@ -189,3 +189,13 @@ class GameIconView(QListView):
             self.game_right_clicked.emit(game)
         else:
             super().mousePressEvent(event)
+
+class GameDetailView(QWidget):
+    def __init__(self, game):
+        super().__init__()
+        self.game = game
+
+        layout = QVBoxLayout()
+        self.label = QLabel(f"这里是游戏《{game.get_title()}》的详情页（未实现）")
+        layout.addWidget(self.label)
+        self.setLayout(layout)

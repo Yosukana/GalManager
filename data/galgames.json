@@ -2,30 +2,16 @@
   {
     "title": {
       "original_name": null,
-      "standard_name": "",
-      "simplified_name": null,
-      "folder_name": "9-nine-Episode2"
-    },
-    "path": "D:/Galgame/9-nine-Episode2/nine_sorairo.exe",
-    "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
-    "played_time": null,
-    "comment": null
-  },
-  {
-    "title": {
-      "original_name": null,
       "standard_name": null,
       "simplified_name": null,
       "folder_name": "9-nine-Episode3"
     },
     "path": "D:/Galgame/9-nine-Episode3/nine_haruiro.exe",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -37,10 +23,27 @@
       "folder_name": "9-nine-Episode4"
     },
     "path": "D:/Galgame\\9-nine-Episode4",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
+    "played_time": null,
+    "comment": null
+  },
+  {
+    "title": {
+      "original_name": "9-nine-そらいろそらうたそらのおと",
+      "standard_name": "9-nine-天色天歌天籁音",
+      "simplified_name": "NIN-G2",
+      "folder_name": "9-nine-Episode2"
+    },
+    "path": "D:/Galgame/9-nine-Episode2/nine_sorairo.exe",
+    "image_path": null,
+    "vote": 7,
+    "start_date": "2022-12-21",
+    "finish_date": "2023-01-03",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -52,10 +55,11 @@
       "folder_name": "9-nine-新章(官中)"
     },
     "path": "D:/Galgame/9-nine-新章(官中)/nine_newEP.exe",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -67,10 +71,11 @@
       "folder_name": "AMB-GPSP"
     },
     "path": "D:/Galgame\\AMB-GPSP",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -82,10 +87,11 @@
       "folder_name": "AMBITIOUS MISSION"
     },
     "path": "D:/Galgame\\AMBITIOUS MISSION",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -97,10 +103,11 @@
       "folder_name": "ATRI -My Dear Moments-"
     },
     "path": "D:/Galgame\\ATRI -My Dear Moments-",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -112,10 +119,11 @@
       "folder_name": "Aokana"
     },
     "path": "D:/Galgame\\Aokana",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -127,10 +135,11 @@
       "folder_name": "Aokana - EXTRA2"
     },
     "path": "D:/SteamLibrary/steamapps/common\\Aokana - EXTRA2",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -142,10 +151,11 @@
       "folder_name": "AokanaExtra1"
     },
     "path": "D:/Galgame\\AokanaExtra1",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -157,10 +167,11 @@
       "folder_name": "Aonatsu_Line"
     },
     "path": "D:/SteamLibrary/steamapps/common\\Aonatsu_Line",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -172,10 +183,11 @@
       "folder_name": "Bunny eShop"
     },
     "path": "D:/SteamLibrary/steamapps/common\\Bunny eShop",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -187,10 +199,11 @@
       "folder_name": "CafeStella"
     },
     "path": "D:/Galgame\\CafeStella",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -202,10 +215,11 @@
       "folder_name": "Doki Doki Literature Club"
     },
     "path": "D:/SteamLibrary/steamapps/common\\Doki Doki Literature Club",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -217,10 +231,11 @@
       "folder_name": "GINKA"
     },
     "path": "D:/Galgame\\GINKA",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -232,10 +247,11 @@
       "folder_name": "HENPRI"
     },
     "path": "D:/SteamLibrary/steamapps/common\\HENPRI",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -247,10 +263,11 @@
       "folder_name": "Kinkoi"
     },
     "path": "D:/Galgame\\Kinkoi",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -262,10 +279,11 @@
       "folder_name": "Kinkoi Golden Time"
     },
     "path": "D:/Galgame\\Kinkoi Golden Time",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -277,10 +295,11 @@
       "folder_name": "L [121214][fairys]いますぐお兄ちゃんに妹だっていいたい"
     },
     "path": "D:/Galgame\\L [121214][fairys]いますぐお兄ちゃんに妹だっていいたい",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -292,10 +311,11 @@
       "folder_name": "MaitetsuLastRun"
     },
     "path": "D:/Galgame\\MaitetsuLastRun",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -307,10 +327,11 @@
       "folder_name": "Monkeys!!"
     },
     "path": "D:/Galgame\\Monkeys!!",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -322,10 +343,11 @@
       "folder_name": "NUKITASHI"
     },
     "path": "D:/Galgame\\NUKITASHI",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -337,10 +359,11 @@
       "folder_name": "NUKITASHI 2"
     },
     "path": "D:/SteamLibrary/steamapps/common\\NUKITASHI 2",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -352,10 +375,11 @@
       "folder_name": "Neko Para Vol.1"
     },
     "path": "D:/Galgame\\Neko Para Vol.1",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -367,10 +391,11 @@
       "folder_name": "Neko Para Vol.3"
     },
     "path": "D:/Galgame\\Neko Para Vol.3",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -382,10 +407,11 @@
       "folder_name": "Neko Para Vol.4"
     },
     "path": "D:/Galgame\\Neko Para Vol.4",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -397,10 +423,11 @@
       "folder_name": "Otaku's Adventure"
     },
     "path": "D:/SteamLibrary/steamapps/common\\Otaku's Adventure",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -412,10 +439,11 @@
       "folder_name": "Parquet"
     },
     "path": "D:/Galgame\\Parquet",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -427,10 +455,11 @@
       "folder_name": "RIDDLEJOKER"
     },
     "path": "D:/Galgame\\RIDDLEJOKER",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -442,10 +471,11 @@
       "folder_name": "SPRB"
     },
     "path": "D:/Galgame\\SPRB",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -457,10 +487,11 @@
       "folder_name": "SenrenBanka"
     },
     "path": "D:/SteamLibrary/steamapps/common\\SenrenBanka",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -472,10 +503,11 @@
       "folder_name": "WagamamaHighSpecOC"
     },
     "path": "D:/Galgame\\WagamamaHighSpecOC",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -487,10 +519,11 @@
       "folder_name": "XSH-NDS+PSP"
     },
     "path": "D:/Galgame\\XSH-NDS+PSP",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -502,10 +535,11 @@
       "folder_name": "YHZ"
     },
     "path": "D:/Galgame\\YHZ",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -517,10 +551,11 @@
       "folder_name": "Yumahorome"
     },
     "path": "D:/Galgame\\Yumahorome",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -532,10 +567,11 @@
       "folder_name": "[110903][NANACAN]妹調教日記～こんなツンデレが俺の妹なわけない!～"
     },
     "path": "D:/Galgame\\[110903][NANACAN]妹調教日記～こんなツンデレが俺の妹なわけない!～",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -547,10 +583,11 @@
       "folder_name": "[wjbly@kf]枯れない世界と終わる花＼不败世界与终焉之花 [汉化硬盘版]"
     },
     "path": "D:/Galgame\\[wjbly@kf]枯れない世界と終わる花＼不败世界与终焉之花 [汉化硬盘版]",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -562,10 +599,11 @@
       "folder_name": "ambitious_after1"
     },
     "path": "D:/Galgame\\ambitious_after1",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -577,10 +615,11 @@
       "folder_name": "ambitious_after2"
     },
     "path": "D:/Galgame\\ambitious_after2",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -592,10 +631,11 @@
       "folder_name": "daydream 白日夢"
     },
     "path": "D:/SteamLibrary/steamapps/common\\daydream 白日夢",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -607,10 +647,11 @@
       "folder_name": "gaokao100"
     },
     "path": "D:/SteamLibrary/steamapps/common\\gaokao100",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -622,10 +663,11 @@
       "folder_name": "koikake"
     },
     "path": "D:/SteamLibrary/steamapps/common\\koikake",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -637,10 +679,11 @@
       "folder_name": "nekopara_after"
     },
     "path": "D:/Galgame\\nekopara_after",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -652,10 +695,11 @@
       "folder_name": "nekopara_vol2"
     },
     "path": "D:/Galgame\\nekopara_vol2",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -667,10 +711,11 @@
       "folder_name": "nine_kokoiro"
     },
     "path": "D:/Galgame\\nine_kokoiro",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -682,10 +727,11 @@
       "folder_name": "sanoba witch"
     },
     "path": "D:/SteamLibrary/steamapps/common\\sanoba witch",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -697,10 +743,11 @@
       "folder_name": "seira_v2_chs1.0"
     },
     "path": "D:/Galgame\\seira_v2_chs1.0",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -712,10 +759,11 @@
       "folder_name": "さくらの雲＊スカアレットの恋"
     },
     "path": "D:/Galgame\\さくらの雲＊スカアレットの恋",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -727,10 +775,11 @@
       "folder_name": "アオイトリ"
     },
     "path": "D:/Galgame\\アオイトリ",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -742,10 +791,11 @@
       "folder_name": "アマツツミ"
     },
     "path": "D:/Galgame\\アマツツミ",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -757,10 +807,11 @@
       "folder_name": "ハミダシクリエイティブ凸"
     },
     "path": "D:/Galgame\\ハミダシクリエイティブ凸",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -772,10 +823,11 @@
       "folder_name": "創作彼女の恋愛公式"
     },
     "path": "D:/Galgame\\創作彼女の恋愛公式",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -787,10 +839,11 @@
       "folder_name": "千の刃濤、桃花染の皇姫"
     },
     "path": "D:/Galgame\\千の刃濤、桃花染の皇姫",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -802,10 +855,11 @@
       "folder_name": "千の刃濤、桃花染の皇姫 -花あかり-"
     },
     "path": "D:/Galgame\\千の刃濤、桃花染の皇姫 -花あかり-",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -817,10 +871,11 @@
       "folder_name": "向日葵的教会与长夏假期"
     },
     "path": "D:/Galgame\\向日葵的教会与长夏假期",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -832,10 +887,11 @@
       "folder_name": "在月之彼岸邂逅"
     },
     "path": "D:/Galgame\\在月之彼岸邂逅",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -847,10 +903,11 @@
       "folder_name": "在月之彼岸邂逅~甜蜜的夏日彩虹~"
     },
     "path": "D:/Galgame\\在月之彼岸邂逅~甜蜜的夏日彩虹~",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -862,10 +919,11 @@
       "folder_name": "夏空彼方"
     },
     "path": "D:/Galgame\\夏空彼方",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -877,10 +935,11 @@
       "folder_name": "多娜多娜ver1.1"
     },
     "path": "D:/Galgame\\多娜多娜ver1.1",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -892,10 +951,11 @@
       "folder_name": "大图书馆的牧羊人"
     },
     "path": "D:/Galgame\\大图书馆的牧羊人",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -907,10 +967,11 @@
       "folder_name": "大图书馆的牧羊人-DreamingSheep-"
     },
     "path": "D:/Galgame\\大图书馆的牧羊人-DreamingSheep-",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -922,10 +983,11 @@
       "folder_name": "大图书馆的牧羊人放学后的最后时光"
     },
     "path": "D:/Galgame\\大图书馆的牧羊人放学后的最后时光",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -937,10 +999,11 @@
       "folder_name": "天使☆騒々 RE-BOOT！"
     },
     "path": "D:/Galgame\\天使☆騒々 RE-BOOT！",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -952,10 +1015,11 @@
       "folder_name": "女装山脉"
     },
     "path": "D:/Galgame\\女装山脉",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -967,10 +1031,11 @@
       "folder_name": "妹调教日记FD"
     },
     "path": "D:/Galgame\\妹调教日记FD",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -982,10 +1047,11 @@
       "folder_name": "娇蛮任性HIGHSPEC"
     },
     "path": "D:/Galgame\\娇蛮任性HIGHSPEC",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -997,10 +1063,11 @@
       "folder_name": "常轨脱离Creative"
     },
     "path": "D:/SteamLibrary/steamapps/common\\常轨脱离Creative",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1012,10 +1079,11 @@
       "folder_name": "恋爱×决胜战"
     },
     "path": "D:/Galgame\\恋爱×决胜战",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1027,10 +1095,11 @@
       "folder_name": "恋爱×决胜战FD"
     },
     "path": "D:/Galgame\\恋爱×决胜战FD",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1042,10 +1111,11 @@
       "folder_name": "恋爱与选举与巧克力"
     },
     "path": "D:/Galgame\\恋爱与选举与巧克力",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1057,10 +1127,11 @@
       "folder_name": "悠之空"
     },
     "path": "D:/Galgame\\悠之空",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1072,10 +1143,11 @@
       "folder_name": "日在校园 HQ"
     },
     "path": "D:/Galgame\\日在校园 HQ",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1087,10 +1159,11 @@
       "folder_name": "春物"
     },
     "path": "D:/Galgame\\春物",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1102,10 +1175,11 @@
       "folder_name": "晴霁之后定是菜花"
     },
     "path": "D:/Galgame\\晴霁之后定是菜花",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1117,10 +1191,11 @@
       "folder_name": "晴霁之后定是菜花盛开的好天气"
     },
     "path": "D:/Galgame\\晴霁之后定是菜花盛开的好天气",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1132,10 +1207,11 @@
       "folder_name": "樱之诗(正式版)"
     },
     "path": "D:/Galgame\\樱之诗(正式版)",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1147,10 +1223,11 @@
       "folder_name": "樱花，萌放 v1.08(已打H补丁)"
     },
     "path": "D:/Galgame\\樱花，萌放 v1.08(已打H补丁)",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1162,10 +1239,11 @@
       "folder_name": "爱因斯坦携爱敬上"
     },
     "path": "D:/Galgame\\爱因斯坦携爱敬上",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1177,10 +1255,11 @@
       "folder_name": "爱因斯坦携爱敬上 APOLLOCRISIS"
     },
     "path": "D:/Galgame\\爱因斯坦携爱敬上 APOLLOCRISIS",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1192,10 +1271,11 @@
       "folder_name": "牛顿与苹果树"
     },
     "path": "D:/Galgame\\牛顿与苹果树",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1207,10 +1287,11 @@
       "folder_name": "牵绊闪耀的恋之伊吕波v2.0"
     },
     "path": "D:/Galgame\\牵绊闪耀的恋之伊吕波v2.0",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1222,10 +1303,11 @@
       "folder_name": "神待ちサナちゃん"
     },
     "path": "D:/Galgame\\神待ちサナちゃん",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1237,10 +1319,11 @@
       "folder_name": "神様のような君へ Extended Edition"
     },
     "path": "D:/Galgame\\神様のような君へ Extended Edition",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1252,10 +1335,11 @@
       "folder_name": "素晴らしき日々HD版"
     },
     "path": "D:/Galgame\\素晴らしき日々HD版",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1267,10 +1351,11 @@
       "folder_name": "纸上魔法使"
     },
     "path": "D:/Galgame\\纸上魔法使",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1282,10 +1367,11 @@
       "folder_name": "终之空Remake"
     },
     "path": "D:/Galgame\\终之空Remake",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1297,10 +1383,11 @@
       "folder_name": "缘之空"
     },
     "path": "D:/Galgame/缘之空/yosuga.exe",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1312,10 +1399,11 @@
       "folder_name": "闪耀青春追逐记！"
     },
     "path": "D:/Galgame/闪耀青春追逐记！/闪耀青春追逐记.exe",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1327,10 +1415,11 @@
       "folder_name": "魔女恋爱日记"
     },
     "path": "D:/Galgame\\魔女恋爱日记",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   },
@@ -1342,10 +1431,11 @@
       "folder_name": "魔女恋爱日记_PSP"
     },
     "path": "D:/Galgame\\魔女恋爱日记_PSP",
+    "image_path": null,
     "vote": null,
-    "start_date": null,
-    "finish_date": null,
-    "finished_date": null,
+    "start_date": "",
+    "finish_date": "",
+    "finished_time": null,
     "played_time": null,
     "comment": null
   }
