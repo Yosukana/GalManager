@@ -1,6 +1,6 @@
 import os
-from PyQt5.QtCore import QObject, pyqtSignal
-from datetime import datetime
+from PyQt5.QtCore import QObject, pyqtSignal, QDate
+from utils import *
 
 class Galgame(QObject):
     data_changed = pyqtSignal(str)
@@ -15,8 +15,8 @@ class Galgame(QObject):
         self._image_path = None
         self._labels = None
         self._vote = None
-        self._start_date = None
-        self._finish_date = None
+        self._start_date = "unknown"
+        self._finish_date = "unknown"
         self._finished_time = None
         self._played_time = None
         self._comment = None
@@ -26,8 +26,8 @@ class Galgame(QObject):
                 "path": self._path,
                 "image_path": self._image_path,
                 "vote": self._vote,
-                "start_date": self._start_date.strftime("%Y-%m-%d") if self._start_date else "",
-                "finish_date": self._finish_date.strftime("%Y-%m-%d") if self._finish_date else "",
+                "start_date": utils.str_date(self._start_date),
+                "finish_date": utils.str_date(self._finish_date),
                 "finished_time": self._finished_time,
                 "played_time": self._played_time,
                 "comment": self._comment}
@@ -62,8 +62,14 @@ class Galgame(QObject):
     def get_vote(self):
         return self._vote
     
+    def get_str_vote(self):
+        if self._vote:
+            return f"{(self._vote/10):.1f}"
+        else:
+            return "/"
+
     def set_vote(self, vote):
-        self._vote = vote
+        self._vote = utils.format_vote(vote)
         self.data_changed.emit("vote")
 
     def get_start_date(self):
@@ -71,7 +77,7 @@ class Galgame(QObject):
     
     def set_start_date(self, date):
         try:
-            self._start_date =  datetime.strptime(date, "%Y-%m-%d").date()
+            self._start_date = utils.format_date(date)
             self.data_changed.emit("start_date")
         except:
             pass
@@ -81,7 +87,7 @@ class Galgame(QObject):
 
     def set_finish_date(self, date):
         try:
-            self._finish_date =  datetime.strptime(date, "%Y-%m-%d").date()
+            self._finish_date = utils.format_date(date)
             self.data_changed.emit("finish_date")
         except:
             pass
