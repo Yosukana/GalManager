@@ -1,6 +1,9 @@
 import os
 from PyQt5.QtCore import QObject, pyqtSignal, QDate
 from utils import *
+import requests
+
+IMAGE_PATH = "./data/images/"
 
 class Galgame(QObject):
     data_changed = pyqtSignal(str)
@@ -21,6 +24,8 @@ class Galgame(QObject):
         self._played_time = None
         self._comment = None
 
+        self._vndb_id = None
+
     def to_dict(self):
         return {"title": self._title,
                 "path": self._path,
@@ -30,7 +35,8 @@ class Galgame(QObject):
                 "finish_date": utils.str_date(self._finish_date),
                 "finished_time": self._finished_time,
                 "played_time": self._played_time,
-                "comment": self._comment}
+                "comment": self._comment,
+                "vndb_id": self._vndb_id}
     
     def get_title(self):
         if self._title["standard_name"]:
@@ -106,12 +112,57 @@ class Galgame(QObject):
         self._played_time = played_time
         self.data_changed.emit("played_time")
 
+    def get_vndb_id(self):
+        return self._vndb_id
+
+    def set_vndb_id(self, id):
+        self._vndb_id = id
+        self.data_changed.emit("vndb_id")
+
     def is_exist(self):
         return os.path.exists(self._path)
 
     def is_exe(self):
         return self._path.lower().endswith(".exe")
     
+    def query_from_vndb(self):
+        url = "https://api.vndb.org/kana/vn"
+        headers = {"Content-Type": "application/json"}
+        data = {
+            "filters": ["search", "=", self.get_vndb_id() if self.get_vndb_id() else self._title.get("folder_name")],
+            "fields": "titles{lang, main, title}, image.url"
+        }
+        try:
+            response = requests.post(url=url, headers=headers, json=data)
+            response_data = response.json()
+            if response_data.get("results"):
+                if response_data.get("more") == False and len(response_data.get("results")) == 1:
+                    print("查询到唯一结果")
+
+                    id = response_data["results"][0]["id"]
+                    self.set_vndb_id(id)
+
+                    titles = response_data["results"][0]["titles"]
+                    for t in titles:
+                        if t["lang"] == "zh-Hans":
+                            self.set_title("standard_name", t["title"])
+                        if t["main"] == True:
+                            self.set_title("original_name", t["title"])
+                    
+                    image_url = response_data["results"][0]["image"]["url"]
+                    response_image = requests.get(image_url)
+                    if response_image.status_code == 200:
+                        with open(f"{IMAGE_PATH}{id}.jpg", 'wb') as file:
+                            file.write(response_image.content)
+
+                else:
+                    pass
+            else:
+                return None
+        except requests.exceptions.RequestException as e:
+            print(f"请求失败: {e}")
+            return None
+
     @staticmethod
     def from_dict(data):
         g = Galgame()

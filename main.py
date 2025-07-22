@@ -9,6 +9,7 @@ from utils import *
 import json
 
 DATA_PATH = "./data/galgames.json"
+TOKEN_VNDB = "4u5o-yo4eo-68ygd-zbz6-jsuoc-dt7tz-eo6t"
 
 class GalManager(QMainWindow):
     def __init__(self):

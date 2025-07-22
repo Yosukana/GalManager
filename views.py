@@ -1,5 +1,5 @@
 from PyQt5.QtCore import Qt, QAbstractTableModel, QVariant, QModelIndex, QAbstractListModel, QSize, pyqtSignal, QRect, QDate
-from PyQt5.QtWidgets import QTableView, QVBoxLayout, QWidget, QListView, QHeaderView, QStyledItemDelegate, QStyleOptionViewItem, QStyle, QLabel, QHBoxLayout, QLineEdit, QDateEdit
+from PyQt5.QtWidgets import QTableView, QVBoxLayout, QWidget, QListView, QHeaderView, QStyledItemDelegate, QStyleOptionViewItem, QStyle, QLabel, QHBoxLayout, QLineEdit, QDateEdit, QPushButton
 from PyQt5.QtGui import QColor
 from utils import *
 from widgets import GalManagerDateEditer
@@ -197,31 +197,57 @@ class GameDetailView(QWidget):
         self.game = game
         self.layout = QVBoxLayout()
 
+        self.title_label = QLabel(f"游戏名：{self.game.get_title()}")
+        self.vote_editor = QLineEdit()
+        self.start_date_editor = GalManagerDateEditer(self.game.get_start_date())
+        self.finish_date_editor = GalManagerDateEditer(self.game.get_finish_date())
+
+        self.temp_row = QHBoxLayout()
+        self.temp_button = QPushButton("临时功能：查询游戏（VNDB）")
+        self.temp_button.clicked.connect(lambda: self.game.query_from_vndb())
+        self.temp_row.addWidget(self.temp_button)
+        self.layout.addLayout(self.temp_row)
+
         self.title_row = QHBoxLayout()
-        self.title_row.addWidget(QLabel(f"游戏名：{self.game.get_title()}"))
+        self.title_row.addWidget(self.title_label)
         self.layout.addLayout(self.title_row)
         
         self.vote_row = QHBoxLayout()
         self.vote_row.addWidget(QLabel("用户评分："))
-        self.vote_row_editer = QLineEdit()
-        self.vote_row_editer.setText(f"{self.game.get_str_vote()}")
-        self.vote_row_editer.textChanged.connect(self.vote_row_editer.setText)
-        self.vote_row_editer.editingFinished.connect(lambda: self.game.set_vote(self.vote_row_editer.text()))
-        self.vote_row.addWidget(self.vote_row_editer)
+        self.vote_editor.setText(f"{self.game.get_str_vote()}")
+        self.vote_editor.editingFinished.connect(lambda: self.game.set_vote(self.vote_editor.text()))
+        self.vote_row.addWidget(self.vote_editor)
         self.layout.addLayout(self.vote_row)
 
         self.start_date_row = QHBoxLayout()
         self.start_date_row.addWidget(QLabel("开始日期："))
-        self.start_date_editer = GalManagerDateEditer(self.game.get_start_date())
-        self.start_date_editer.valueChanged.connect(self.game.set_start_date)
-        self.start_date_row.addWidget(self.start_date_editer)
+        self.start_date_editor.valueChanged.connect(self.game.set_start_date)
+        self.start_date_row.addWidget(self.start_date_editor)
         self.layout.addLayout(self.start_date_row)
 
         self.finish_date_row = QHBoxLayout()
         self.finish_date_row.addWidget(QLabel("完成日期："))
-        self.finish_date_editer = GalManagerDateEditer(self.game.get_finish_date())
-        self.finish_date_editer.valueChanged.connect(self.game.set_finish_date)
-        self.finish_date_row.addWidget(self.finish_date_editer)
+        self.finish_date_editor.valueChanged.connect(self.game.set_finish_date)
+        self.finish_date_row.addWidget(self.finish_date_editor)
         self.layout.addLayout(self.finish_date_row)
 
         self.setLayout(self.layout)
+
+        self.game.data_changed.connect(self.refresh_ui)
+
+    def refresh_ui(self, str):
+        self.title_label.setText(f"游戏名：{self.game.get_title()}")
+
+        self.vote_editor.blockSignals(True)
+        self.vote_editor.setText(f"{self.game.get_str_vote()}")
+        self.vote_editor.blockSignals(False)
+
+        self.start_date_editor.blockSignals(True)
+        self.start_date_editor.setValue(self.game.get_start_date())
+        self.start_date_editor.blockSignals(False)
+        
+        self.finish_date_editor.blockSignals(True)
+        self.finish_date_editor.setValue(self.game.get_finish_date())
+        self.finish_date_editor.blockSignals(False)
+
+        self.update()
