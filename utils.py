@@ -1,8 +1,9 @@
+import os
+
+import ctypes
+
 from PyQt5.QtGui import QIcon
 from PyQt5.QtWinExtras import QtWin
-from PyQt5.QtCore import QDate
-import ctypes
-import os
 
 class utils():
     @staticmethod
@@ -22,7 +23,7 @@ class utils():
         return os.path.commonpath([abs_path1, abs_path2]) == abs_path1
     
     @staticmethod
-    def format_vote(value):
+    def format_vote(value: str | int):
         if isinstance(value, int):
             if 0 <= value <= 100:
                 return value
@@ -39,23 +40,3 @@ class utils():
             except ValueError:
                 return None
             
-    @staticmethod
-    def format_date(date):
-        try:
-            if type(date) == QDate or date == "TBA":
-                return date
-            parts = date.split("-")
-            if len(parts) != 3:
-                return "unknown"
-            year, month, day = map(int, parts)
-            qdate = QDate(year, month, day)
-            return qdate if qdate.isValid() else "unknown"
-        except (ValueError, TypeError):
-            return "unknown"
-    
-    @staticmethod
-    def str_date(date):
-        if type(date) == QDate:
-            return date.toString("yyyy-MM-dd")
-        else:
-            return date
