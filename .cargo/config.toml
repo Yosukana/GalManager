@@ -1,0 +1,8 @@
+# MSVC link.exe creates temporary files in %TEMP%. Some terminals / sandboxes
+# cannot write to the default user Temp directory, which makes every link step
+# fail with LNK1104 (for example "lnk{...}.tmp"). Point the compiler and linker
+# processes started by Cargo at a project-local temp directory instead. This
+# only affects Cargo/rustc/link.exe children; system-wide TEMP is untouched.
+[env]
+TEMP = { value = "tmp", relative = true, force = true }
+TMP = { value = "tmp", relative = true, force = true }
